@@ -1,0 +1,43 @@
+﻿@model List<ClothingStoreProject.Models.Category>
+@*Tinh currentId de lay category nao*@
+
+@{
+    int? currentId = null;
+
+    if (Context.Request.RouteValues.ContainsKey("id"))
+    {
+        int parsedId;
+        if (int.TryParse(Context.Request.RouteValues["id"]?.ToString(), out parsedId))
+        {
+            currentId = parsedId;
+        }
+    }
+}
+<style>
+    .category-link {
+        color: black;
+        text-decoration: none;
+        display: block;
+        padding: 6px 10px;
+        margin: 4px 0;
+        transition: all 0.3s ease;
+    }
+
+        .category-link.active {
+            color: red;
+            font-weight: bold;
+            background-color: #f2f2f2;
+            border-left: 4px solid red;
+            width: fit-content;
+        }
+</style>
+
+
+<div class="row" style="display: flex; flex-wrap:nowrap">
+    <div style="width:30%; padding-left:5%">
+        @foreach (var cate in Model)
+        {
+            <a asp-controller="Category" asp-action="Category" asp-route-id="@cate.Id" class="category-link @(currentId == cate.Id ? "active" : "")">@cate.Name</a>
+        }
+    </div>
+</div>

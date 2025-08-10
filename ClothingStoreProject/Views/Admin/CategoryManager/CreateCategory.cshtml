@@ -1,0 +1,21 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model Category
+@{
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml"; // Dùng layout admin
+    ViewData["Title"] = "Thêm danh mục";
+}
+
+<h2>Thêm danh mục</h2>
+
+<form asp-action="CreateCategory">
+    <div class="form-group">
+        <label>Tên danh mục</label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-success mt-2">Lưu</button>
+    <a asp-action="Dashboard" asp-route-viewType="Category" class="btn btn-secondary mt-2">Hủy</a>
+</form>
+

@@ -1,0 +1,27 @@
+﻿    @model List<ClothingStoreProject.Models.Product>
+
+@{
+    ViewBag.Title = "CategoryName";
+
+}
+<div class="container mt-5">
+    <a asp-controller="Category" asp-action="Index" style="color:MenuText"><h2>Category</h2></a>
+    <div class="row" style="width: 100%; display: flex; flex-direction: row; flex-wrap: nowrap">
+        <div class="col-md-3">
+            <ul class="list-unstyled">
+                @await Component.InvokeAsync("Category")
+            </ul>
+        </div>
+
+        <div class="col">
+            <div class="row product-list">
+                    @foreach (var product in Model)
+                    {
+                        <partial name="_ProductPartialView" model="product" />
+                    }
+                </div>
+            </div>
+    </div>
+</div>
+
+

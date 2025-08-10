@@ -1,0 +1,28 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    var message = TempData["Success"] as string;
+    var orderId = TempData["OrderId"];
+}
+
+@if (!string.IsNullOrEmpty(message) && orderId != null)
+{
+    <div class="modal fade show d-block" tabindex="-1" role="dialog" style="background-color: rgba(0, 0, 0, 0.3);">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content p-4 text-center border-0 shadow rounded">
+                <div class="mx-auto mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#22c55e" viewBox="0 0 24 24">
+                        <path d="M20.285 2.859l-11.285 11.286-5.285-5.286-3.715 3.715 9 9 15-15z" />
+                    </svg>
+                </div>
+                <h5 class="mb-2">Success Message</h5>
+                <p>@message</p>
+                <div class="d-flex justify-content-center gap-3 mt-3">
+                    <a asp-controller="Order" asp-action="DetailOrder" asp-route-id="@orderId" class="btn btn-success">View Details</a>
+                    <a href="#" class="btn btn-outline-secondary" onclick="this.closest('.modal').remove()">Dismiss</a>
+                </div>
+            </div>
+        </div>
+    </div>
+}

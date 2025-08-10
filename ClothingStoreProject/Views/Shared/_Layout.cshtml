@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+   @inject UserManager<AppUser> UserManager
+   @inject IHttpContextAccessor HttpContextAccessor
+   @{
+    int cartCount = 0;
+    var session = HttpContextAccessor.HttpContext.Session;
+    string jsonCart = session.GetString("Cart");
+
+    if (!string.IsNullOrEmpty(jsonCart))
+    {
+        var cartItems = JsonConvert.DeserializeObject<List<CartItem>>(jsonCart);
+        cartCount = cartItems.Sum(item => item.Quantity);
+    }
+   }
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+
+    <title>Sixteen Clothing HTML Template</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="~/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!--
+
+    TemplateMo 546 Sixteen Clothing
+
+    https://templatemo.com/tm-546-sixteen-clothing
+
+    -->
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="~/assets/css/fontawesome.css">
+    <link rel="stylesheet" href="~/assets/css/templatemo-sixteen.css">
+    <link rel="stylesheet" href="~/assets/css/owl.css">
+
+
+</head>
+
+<body>
+
+    <!-- ***** Preloader Start ***** -->
+    <div id="preloader">
+        <div class="jumper">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <!-- ***** Preloader End ***** -->
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" asp-action="index" asp-controller="home"><h2>Sixteen <em>Clothing</em></h2></a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item @(ViewContext.RouteData.Values["controller"]?.ToString() == "Home" ? "active" : "")">
+                            <a class="nav-link" asp-action="index" asp-controller="home">
+                                Home
+                            </a>
+                        </li>
+
+                        
+
+                        <li class="nav-item @(ViewContext.RouteData.Values["controller"]?.ToString() == "Order" ? "active" : "")">
+                            <a class="nav-link" asp-controller="Order" asp-action="History">
+                                Order History
+                            </a>
+                        </li>
+
+                        <li class="nav-item @(ViewContext.RouteData.Values["action"]?.ToString() == "SaleOff" ? "active" : "")">
+                            <a class="nav-link" asp-controller="Product" asp-action="SaleOff">
+                                Sale Off
+                            </a>
+                        </li>
+
+                        <li class="nav-item @(ViewContext.RouteData.Values["action"]?.ToString() == "Aboutus" ? "active" : "")">
+                            <a class="nav-link" asp-controller="Home" asp-action="Aboutus">About Us</a>
+                        </li>
+
+                        <li class="nav-item @(ViewContext.RouteData.Values["action"]?.ToString() == "Contact" ? "active" : "")">
+                            <a class="nav-link" asp-controller="Home" asp-action="Contact">Contact Us</a>
+                        </li>
+                        <li class="nav-item dropdown @(ViewContext.RouteData.Values["controller"]?.ToString() == "Category" ? "active" : "")">
+                            <a class="nav-link dropdown-toggle" asp-controller="Category" asp-action="Index" id="categoryDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Category
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="categoryDropdown">
+                                @await Component.InvokeAsync("Category")
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="auth-fixed">
+                    @{
+                        var user = await UserManager.GetUserAsync(User);
+                    }
+                    <a href="/Cart" class="text-primary mr-3 position-relative">
+                        <i class="fa fa-shopping-cart"></i>
+                        @if (cartCount > 0)
+                        {
+                            <span class="badge badge-danger position-absolute" style="top: -8px; right: -10px;">@cartCount</span>
+                        }
+                    </a>
+
+                    @if ( user != null && User.Identity.IsAuthenticated)
+                    {
+                        <div class="auth-info">
+                            <span class="text-white">Hello, @user.FirstName <em> @user.LastName</em>!</span>
+                            <div class="auth-actions">
+                                <form id="logoutForm" class="d-inline" asp-area="Identity" asp-action="Logout" asp-controller="User" asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })">
+                                    <button id="logout" type="submit" class="btn btn-link text-danger p-0">Logout</button>
+                                </form>
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <partial name="_LoginPartial"/>
+                    }
+                </div>
+            </div>
+        </nav>
+    </header>
+    @RenderBody()
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="inner-content">
+                        <p>
+                            Copyright &copy; 2020 Sixteen Clothing Co., Ltd.
+
+                            - Design: <a rel="nofollow noopener" href="https://templatemo.com" target="_blank">TemplateMo</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </footer>
+
+
+    <!-- Bootstrap core JavaScript -->
+    <script src="~/vendor/jquery/jquery.min.js"></script>
+    <script src="~/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- Additional Scripts -->
+    <script src="~/assets/js/custom.js"></script>
+    <script src="~/assets/js/owl.js"></script>
+    <script src="~/assets/js/slick.js"></script>
+    <script src="~/assets/js/isotope.js"></script>
+    <script src="~/assets/js/accordions.js"></script>
+
+
+    <script language="text/Javascript">
+
+        cleared[0] = cleared[1] = cleared[2] = 0; //set a cleared flag for each field
+        function clearField(t) {                   //declaring the array outside of the
+            if (!cleared[t.id]) {                      // function makes it static and global
+                cleared[t.id] = 1;  // you could use true and false, but that's more typing
+                t.value = '';         // with more chance of typos
+                t.style.color = '#fff';
+            }
+        }
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>

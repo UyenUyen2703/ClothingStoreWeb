@@ -1,0 +1,50 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model ClothingStoreProject.Models.Order
+
+@{
+    ViewData["Title"] = "Order Detail";
+}
+
+<div class="container mt-5">
+    <div class="alert alert-success d-flex align-items-center" role="alert">
+        <svg class="bi flex-shrink-0 me-2" width="24" height="24" role="img" aria-label="Success:">
+            <use xlink:href="#check-circle-fill" />
+        </svg>
+        <div>
+            <strong>Order successful! </strong>Thank you for shopping at our store.
+        </div>
+    </div>
+
+    <h2>Order information #@Model.Id</h2>
+    <p><strong>Date Ordered:</strong> @(Model.CreatedAt.HasValue ? Model.CreatedAt.Value.ToString("dd/MM/yyyy HH:mm") : "")</p>
+    <p><strong>Shipping Address:</strong> @Model.Address</p>
+    <p><strong>Status:</strong> @Model.Status</p>
+
+    <h4>Product List</h4>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Product Name</th>
+                <th>Quantity</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.OrderProducts)
+            {
+                <tr>
+                    <td>@item.Product?.Name</td>
+                    <td>@item.Quantity</td>
+                    <td>@(item.Product?.Price?.ToString("N0")) đ</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h4 class="text-end">Total: <span class="text-danger fw-bold">@Model.Price?.ToString("N0") đ</span></h4>
+
+    <a asp-controller="Home" asp-action="Index" class="btn btn-primary">Back to Home</a>
+</div>
+

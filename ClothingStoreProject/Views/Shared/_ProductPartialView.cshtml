@@ -1,0 +1,74 @@
+﻿@model ClothingStoreProject.Models.Product
+
+@{
+    ViewData["IsPartialView"] = true; //Key Name
+    var originalPrice = @Model.Price ?? 0;
+    var discount = @Model.Discount ?? 0;
+    var finalPrice = originalPrice * (1 - discount / 100);
+    double rating = @Model.Rating ?? 0;
+    int fullStars = (int)double.Truncate(rating);
+    bool hasHalfStar = (rating - fullStars) >= 0.5;
+    int emptyStars = 5 - fullStars - (hasHalfStar ? 1 : 0);
+}
+<div class="col-md-4 mb-4">
+    <div class="card h-100">
+        @if (discount > 0)
+        {
+            <div class="discount-badge">
+                -@discount%
+            </div>
+        }
+        <a asp-controller="Product" asp-action="Detail" asp-route-id="@Model.Id"><img class="card-img-top" src="@Url.Content("~/" + @Model.Images)" alt="@Model.Name" /></a>
+        <div class="card-body">
+            <h5 class="card-title">@Model.Name</h5>
+            <div style="display: flex;flex-direction: row-reverse;justify-content: flex-end;">
+                <div>
+                    @if (discount > 0)
+                    {
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span style="text-decoration: line-through; color: gray;">
+                                @originalPrice.ToString("N0", new System.Globalization.CultureInfo("vi-VN")) đ
+                            </span>
+                            <span style="color: red; font-weight: bold;">
+                                @finalPrice.ToString("N0", new System.Globalization.CultureInfo("vi-VN")) đ
+                            </span>
+                        </div>
+
+
+                    }
+                    else
+                    {
+                        <p style="color: red; font-weight: bold; font-size:16px ">
+                            @finalPrice.ToString("N0", new System.Globalization.CultureInfo("vi-VN")) đ
+                        </p>
+                    }
+                    
+                </div>
+
+
+            </div>
+            <div>
+                <p class="decription">@Model.Description</p>
+                <ul class="stars">
+                    @for (int i = 0; i < fullStars; i++)
+                    {
+                        <li><i class="fa fa-star" style="color: red;"></i></li>
+                    }
+
+                    @if (hasHalfStar)
+                    {
+                        <li><i class="fa fa-star-half-o" style="color: red;"></i></li>
+                    }
+
+                    @for (int i = 0; i < emptyStars; i++)
+                    {
+                        <li><i class="fa fa-star-o" style="color: lightgray;"></i></li>
+                    }
+                </ul>
+
+                <span>Reviews (24)</span>
+            </div>
+        </div>
+    </div>
+</div>
+

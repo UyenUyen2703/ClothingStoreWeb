@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\views\\order\\detailorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\views\\order\\detailorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ClothingStoreProject/True/SqlTable/dbo.AspNetUsers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\views\\shared\\components\\category\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\views\\shared\\components\\category\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\views\\shared\\_productpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\views\\shared\\_productpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|c:\\users\\uyenm\\documents\\webdevelopment\\clothingstoreproject\\clothingstoreproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E9683-B41E-433D-918A-727E2A95FC63}|ClothingStoreProject\\ClothingStoreProject.csproj|solutionrelative:clothingstoreproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\User\\Register.cshtml",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Views\\User\\Register.cshtml",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\User\\Register.cshtml",
+              "RelativeToolTip": "ClothingStoreProject\\Views\\User\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T06:46:36.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ClothingStoreProject\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:46:21.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DetailOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Order\\DetailOrder.cshtml",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Views\\Order\\DetailOrder.cshtml",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Order\\DetailOrder.cshtml",
+              "RelativeToolTip": "ClothingStoreProject\\Views\\Order\\DetailOrder.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T06:46:15.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ClothingStoreProject\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAhwKcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:43:48.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.AspNetUsers [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ClothingStoreProject/True/SqlTable/dbo.AspNetUsers.sql",
+              "ToolTip": "dbo.AspNetUsers [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-09T06:42:46.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ClothingStoreProject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAGEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T06:38:56.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "RelativeToolTip": "ClothingStoreProject\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T06:38:20.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ClothingStoreProject\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T06:38:02.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ProductPartialView.cshtml",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Shared\\_ProductPartialView.cshtml",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Views\\Shared\\_ProductPartialView.cshtml",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Views\\Shared\\_ProductPartialView.cshtml",
+              "RelativeToolTip": "ClothingStoreProject\\Views\\Shared\\_ProductPartialView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T06:37:53.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ClothingStoreProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:36:12.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ClothingStoreProject\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\uyenm\\Documents\\WebDevelopment\\ClothingStoreProject\\ClothingStoreProject\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ClothingStoreProject\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:35:25.414Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

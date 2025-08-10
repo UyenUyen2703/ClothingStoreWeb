@@ -1,0 +1,8 @@
+﻿@{
+    ViewData["Title"] = "Model List Page";
+}
+@model List<ClothingStoreProject.Models.Product>
+@foreach (var product in Model)
+{
+    <partial name="_ProductPartialView" model="product" />
+}

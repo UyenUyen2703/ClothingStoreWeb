@@ -1,0 +1,71 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model ClothingStoreProject.Models.Product
+
+@{
+    var originalPrice = Model.Price ?? 0;
+    var discount = Model.Discount ?? 0;
+    var finalPrice = originalPrice * (1 - discount / 100);
+    double rating = Model.Rating ?? 0;
+    int fullStars = (int)Math.Truncate(rating);
+    bool hasHalfStar = (rating - fullStars) >= 0.5;
+    int emptyStars = 5 - fullStars - (hasHalfStar ? 1 : 0);
+}
+
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="@Url.Content("~/" + Model.Images)" alt="@Model.Name" class="img-fluid" />
+        </div>
+
+        <div class="col-md-6">
+            <h2>@Model.Name</h2>
+
+            @if (discount > 0)
+            {
+                <span class="badge badge-danger mb-2">Giảm @discount%</span>
+            }
+
+            <div style="display: flex; flex-direction: row-reverse; justify-content: flex-end;">
+                <h4 class="text-muted" style="text-decoration: line-through; margin-left: 10px;">
+                    @originalPrice.ToString("N0", new System.Globalization.CultureInfo("vi-VN")) đ
+                </h4>
+                <h4 style="color: red; font-weight: bold;">
+                    @finalPrice.ToString("N0", new System.Globalization.CultureInfo("vi-VN")) đ
+                </h4>
+            </div>
+
+            <div class="my-3">
+                <p>Mô tả:</p>
+                <p>@Model.Description</p>
+            </div>
+
+            <div class="my-3">
+                <strong>Đánh giá:</strong>
+                <ul class="stars list-inline">
+                    @for (int i = 0; i < fullStars; i++)
+                    {
+                        <li class="list-inline-item"><i class="fa fa-star text-warning"></i></li>
+                    }
+                    @if (hasHalfStar)
+                    {
+                        <li class="list-inline-item"><i class="fa fa-star-half-o text-warning"></i></li>
+                    }
+                    @for (int i = 0; i < emptyStars; i++)
+                    {
+                        <li class="list-inline-item"><i class="fa fa-star-o text-secondary"></i></li>
+                    }
+                </ul>
+                <span>(24 đánh giá)</span>
+            </div>
+            <form asp-controller="Cart" asp-action="AddToCart" method="post">
+                <input type="hidden" name="id" value="@Model.Id" />
+                <button type="submit" class="btn btn-primary">
+                    <i class="fa fa-shopping-cart"></i> Thêm vào giỏ
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
